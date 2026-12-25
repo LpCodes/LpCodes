@@ -33,11 +33,6 @@
 
 ---
 
-### 🛡️ **Cybersecurity & Network Analysis**
-*Ensuring system integrity through ethical hacking and protocol analysis.*
-- **Tools:** Kali Linux, Wireshark, Burp Suite, Metasploit, OpenSSL
-- **Focus Areas:** Network Protocol Inspection, Penetration Testing, OWASP Standards, Ethical Hacking
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=1000&color=00FF9C&center=true&vCenter=true&width=450&height=30&lines=Analyzing+packets...;Inspecting+protocols...;System+secure+%E2%9C%93" alt="Security Terminal"/>
 </p>
